@@ -1,0 +1,135 @@
+.skills {
+    padding: 6rem 8%;
+    background: var(--color-background);
+    font-family: "Courier New", monospace;
+}
+
+.section-heading {
+    margin-bottom: 3.5rem;
+}
+
+.section-label {
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+
+.section-heading h2 {
+    color: var(--color-text);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+}
+
+.highlight {
+    color: var(--color-primary);
+    text-shadow: 0 0 12px rgba(0, 255, 156, 0.25);
+}
+
+.heading-line {
+    width: 80px;
+    height: 3px;
+    margin-top: 1rem;
+    background: var(--color-primary);
+    box-shadow: 0 0 10px rgba(0, 255, 156, 0.4);
+}
+
+.section-description {
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-top: 1.25rem;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.skill-category {
+    padding: 1.75rem;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-category:hover {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 18px rgba(0, 255, 156, 0.06);
+}
+
+.skill-category h3 {
+    color: var(--color-text);
+    font-size: 1rem;
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+}
+
+.terminal-green {
+    color: var(--color-primary);
+}
+
+.skill-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.skill-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9rem 1rem;
+    background: var(--color-background);
+    border: 1px solid #191919;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.skill-item:hover {
+    border-color: var(--color-secondary);
+    transform: translateX(4px);
+}
+
+.skill-name {
+    color: var(--color-text);
+    font-size: 0.9rem;
+}
+
+.skill-tag {
+    color: var(--color-secondary);
+    font-size: 0.65rem;
+    letter-spacing: 0.5px;
+    text-align: right;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills {
+        padding: 4rem 5%;
+    }
+
+    .skill-category {
+        padding: 1.25rem;
+    }
+
+    .skill-item {
+        padding: 0.75rem;
+    }
+
+    .skill-name {
+        font-size: 0.8rem;
+    }
+
+    .skill-tag {
+        font-size: 0.6rem;
+    }
+}
