@@ -1,0 +1,134 @@
+.about {
+    padding: 6rem 8%;
+    background: var(--color-surface);
+    font-family: "Courier New", monospace;
+}
+
+.section-heading {
+    margin-bottom: 3.5rem;
+}
+
+.section-label {
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+
+.section-heading h2 {
+    color: var(--color-text);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+}
+
+.highlight {
+    color: var(--color-primary);
+    text-shadow: 0 0 12px rgba(0, 255, 156, 0.25);
+}
+
+.heading-line {
+    width: 80px;
+    height: 3px;
+    margin-top: 1rem;
+    background: var(--color-primary);
+    box-shadow: 0 0 10px rgba(0, 255, 156, 0.4);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.about-text {
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.about-text h3 {
+    color: var(--color-text);
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+}
+
+.terminal-green {
+    color: var(--color-primary);
+}
+
+.terminal-cyan {
+    color: var(--color-secondary);
+}
+
+.about-text p {
+    margin-bottom: 1.25rem;
+}
+
+.closing-brace {
+    font-size: 1.5rem;
+}
+
+.about-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.info-card:hover {
+    border-color: var(--color-primary);
+    transform: translateX(5px);
+}
+
+.info-icon {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    font-weight: bold;
+    min-width: 35px;
+}
+
+.info-card h4 {
+    color: var(--color-secondary);
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.5rem;
+}
+
+.info-card p {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about {
+        padding: 4rem 5%;
+    }
+
+    .about-text h3 {
+        font-size: 1.1rem;
+    }
+
+    .info-card {
+        padding: 1rem;
+    }
+}
