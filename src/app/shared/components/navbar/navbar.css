@@ -1,0 +1,64 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 5%;
+    background-color: #0a0a0a;
+    border-bottom: 1px solid #1f2937;
+    font-family: "Courier New", monospace;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.terminal-symbol {
+    color: #00ff9c;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.brand-name {
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.highlight {
+    color: #00ff9c;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.navbar-links a {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+    color: #00ff9c;
+}
+
+.navbar-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #00ff9c;
+    font-size: 0.75rem;
+}
+
+.status-indicator {
+    width: 8px;
+    height: 8px;
+    background-color: #00ff9c;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #00ff9c;
+}
