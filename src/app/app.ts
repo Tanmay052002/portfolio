@@ -5,10 +5,11 @@ import { Navbar } from './shared/components/navbar/navbar';
 import { About } from './features/home/presentation/components/about/about';
 import { Skills } from './features/home/presentation/components/skills/skills';
 import { Projects } from './features/home/presentation/components/projects/projects';
+import { Contact } from './features/home/presentation/components/contact/contact';
 
 @Component({
   selector: 'app-root',
-  imports: [Hero, Navbar, RouterOutlet, About, Skills, Projects],
+  imports: [Hero, Navbar, RouterOutlet, About, Skills, Projects, Contact],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
