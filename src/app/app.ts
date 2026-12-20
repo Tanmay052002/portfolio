@@ -6,10 +6,11 @@ import { About } from './features/home/presentation/components/about/about';
 import { Skills } from './features/home/presentation/components/skills/skills';
 import { Projects } from './features/home/presentation/components/projects/projects';
 import { Contact } from './features/home/presentation/components/contact/contact';
+import { Footer } from './shared/components/footer/footer';
 
 @Component({
   selector: 'app-root',
-  imports: [Hero, Navbar, RouterOutlet, About, Skills, Projects, Contact],
+  imports: [Hero, Navbar, RouterOutlet, About, Skills, Projects, Contact, Footer],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
