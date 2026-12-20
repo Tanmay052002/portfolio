@@ -1,0 +1,231 @@
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 4rem;
+    min-height: calc(100vh - 80px);
+    padding: 5rem 8%;
+    background: var(--color-background);
+    font-family: "Courier New", monospace;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.terminal-label {
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-bottom: 1.5rem;
+}
+
+.prompt {
+    color: var(--color-secondary);
+    margin-right: 0.5rem;
+}
+
+.hero h1 {
+    color: var(--color-text);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+.highlight {
+    color: var(--color-primary);
+    text-shadow: 0 0 15px rgba(0, 255, 156, 0.3);
+}
+
+.hero h2 {
+    color: var(--color-secondary);
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    margin-bottom: 1.5rem;
+}
+
+.cursor {
+    color: var(--color-primary);
+    animation: blink 1s step-end infinite;
+}
+
+.hero-description {
+    color: var(--color-text-muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 2rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 0.9rem 1.5rem;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--color-primary);
+    color: var(--color-background);
+    border: 1px solid var(--color-primary);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 20px rgba(0, 255, 156, 0.4);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    background: transparent;
+}
+
+.btn-secondary:hover {
+    background: rgba(0, 255, 156, 0.08);
+    transform: translateY(-3px);
+}
+
+.hero-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.hero-tech span {
+    color: var(--color-secondary);
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+}
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.terminal-window {
+    width: 100%;
+    max-width: 520px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    box-shadow: 0 0 30px rgba(0, 255, 156, 0.08);
+}
+
+.terminal-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: #171717;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.terminal-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.red {
+    background: #ff5f56;
+}
+
+.yellow {
+    background: #ffbd2e;
+}
+
+.green {
+    background: #27c93f;
+}
+
+.terminal-title {
+    color: var(--color-text-muted);
+    font-size: 0.75rem;
+    margin-left: auto;
+}
+
+.terminal-body {
+    padding: 1.5rem;
+    color: var(--color-text);
+    font-size: 0.9rem;
+    line-height: 1.9;
+    overflow-x: auto;
+}
+
+.indent {
+    padding-left: 1.5rem;
+}
+
+.terminal-green {
+    color: var(--color-primary);
+}
+
+.terminal-cyan {
+    color: var(--color-secondary);
+}
+
+.terminal-output {
+    color: var(--color-text-muted);
+}
+
+/* Animations */
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        padding: 4rem 6%;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-visual {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 3rem 5%;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        text-align: center;
+        width: 100%;
+    }
+
+    .terminal-body {
+        font-size: 0.75rem;
+        padding: 1rem;
+    }
+}
