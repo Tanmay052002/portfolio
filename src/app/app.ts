@@ -4,10 +4,11 @@ import { Hero } from './features/home/presentation/components/hero/hero';
 import { Navbar } from './shared/components/navbar/navbar';
 import { About } from './features/home/presentation/components/about/about';
 import { Skills } from './features/home/presentation/components/skills/skills';
+import { Projects } from './features/home/presentation/components/projects/projects';
 
 @Component({
   selector: 'app-root',
-  imports: [Hero, Navbar, RouterOutlet, About, Skills],
+  imports: [Hero, Navbar, RouterOutlet, About, Skills, Projects],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
